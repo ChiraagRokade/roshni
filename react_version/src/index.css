@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #91220f;
+  --color-brand-accent: #cb422b;
+  --color-brand-navy: #193040;
+  --color-brand-dark: #3e4551;
+  --font-serif: "Roboto Serif", serif;
+}
+
+html, body {
+  font-family: "Roboto Serif", serif;
+  scroll-behavior: smooth;
+  background-color: #ffffff;
+}
+
+/* Premium utility classes */
+.transition-premium {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.shadow-premium {
+  box-shadow: 0 10px 25px -5px rgba(25, 48, 64, 0.1), 0 8px 10px -6px rgba(25, 48, 64, 0.05);
+}
+
+.shadow-premium-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.shadow-premium-hover:hover {
+  box-shadow: 0 20px 35px -10px rgba(145, 34, 15, 0.15), 0 12px 15px -8px rgba(145, 34, 15, 0.1);
+  transform: translateY(-4px);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #91220f;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #cb422b;
+}
+
+/* Custom popup and lightbox transitions */
+.modal-overlay-fade {
+  background-color: rgba(25, 48, 64, 0.75);
+  backdrop-filter: blur(4px);
+}
+
+/* Navigation link underline micro-animation */
+.nav-link-underline {
+  position: relative;
+}
+.nav-link-underline::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #91220f;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+.nav-link-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}

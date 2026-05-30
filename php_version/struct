@@ -1,0 +1,16 @@
+<!-- @author Chiraag Rokade <chiraagrokade@gmail.com> -->
+<!-- HEADER -->
+<?php
+include 'assets/header.php'
+?>
+<!-- HEADER -->
+
+<!-- MAIN -->
+
+<!-- MAIN -->
+
+<!-- FOOTER -->
+<?php
+include 'assets/footer.php'
+?>
+<!-- FOOTER -->
